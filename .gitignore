@@ -16,7 +16,7 @@ build/
 graphify-out/
 .graphify_*.json
 .graphify_python
-.claude/
+.claude/*
 skills/
 # The packaged skill bundles under graphify/skills/ are generated, committed
 # artifacts (rendered by tools/skillgen). Keep them tracked even though the
@@ -27,6 +27,9 @@ skills/
 /skills/*
 !/skills/graphify/
 !/skills/graphify/**
+# Vendored Claude Code skills (obsidianmd/obsidian-skills) loaded by cloud sessions.
+!.claude/skills/
+!.claude/skills/**
 # The skillgen core fragments are the human-edited source of the lean SKILL.md.
 # A global "core" ignore (for core dumps) would otherwise drop them.
 !tools/skillgen/fragments/core/
